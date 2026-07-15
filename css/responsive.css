@@ -1,0 +1,95 @@
+@media (max-width: 850px) {
+    .topo {
+        min-height: auto;
+        padding: 15px 0;
+    }
+
+    .container-topo {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .logo {
+        width: 70px;
+        height: 70px;
+    }
+
+    .navegacao {
+        width: 100%;
+        order: 3;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 22px;
+    }
+
+    .inicio {
+        min-height: 580px;
+    }
+
+    .inicio h1 {
+        font-size: 43px;
+    }
+
+    .grade-projetos {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .container-topo {
+        justify-content: center;
+    }
+
+    .botao-contato {
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .inicio {
+        padding: 80px 0;
+        text-align: center;
+    }
+
+    .inicio h1 {
+        font-size: 35px;
+    }
+
+    .descricao {
+        font-size: 16px;
+    }
+
+    .botoes-inicio {
+        flex-direction: column;
+    }
+
+    .botao-principal,
+    .botao-secundario {
+        width: 100%;
+        text-align: center;
+    }
+
+    .sobre,
+    .projetos,
+    .faq,
+    .contato {
+        padding: 70px 0;
+    }
+
+    .sobre h2,
+    .projetos h2,
+    .faq h2,
+    .contato h2 {
+        font-size: 30px;
+    }
+}

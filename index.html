@@ -1,45 +1,240 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meu Site</title>
-    <link rel="stylesheet" href="./css/responsive.css">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Site institucional voltado para projetos sociais, comunidade e transformação."
+    >
+
+    <title>CG - Projetos Sociais</title>
+
     <link rel="stylesheet" href="./css/styles.css">
-    <meta name="description"
-        content="Este é o meu site pessoal, onde compartilho informações sobre mim e meus projetos.">
-    
-    </head>
+    <link rel="stylesheet" href="./css/responsive.css">
+</head>
 
-    <body>
-        <header class="topo">
-            <div class="faixa">
-            <section>
-                <nav>
-                    <ul>
-                        <li><a href="#">Início</a></li>
-                        <li><a href="#">Sobre</a></li>
-                        <li><a href="#">Projetos</a></li>
-                        <li><a href="#">Contato</a></li>
-                    </ul>
-                </nav>
-            </section>
+<body>
+
+    <header class="topo">
+        <div class="container-topo">
+
+            <a href="#inicio" class="logo">
+                <img
+                    src="./assets/img/logogreen.png"
+                    alt="Logo CG"
+                >
+            </a>
+
+            <nav class="navegacao">
+                <ul class="menu">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <a href="#contato" class="botao-contato">
+                Fale conosco
+            </a>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="inicio" id="inicio">
+            <div class="container">
+                <p class="destaque">Cuidado, crescimento e comunidade</p>
+
+                <h1>Transformando vidas por meio de ações sociais</h1>
+
+                <p class="descricao">
+                    Trabalhamos para apoiar comunidades, promover oportunidades
+                    e construir um futuro mais humano e sustentável.
+                </p>
+
+                <div class="botoes-inicio">
+                    <a href="#projetos" class="botao-principal">
+                        Conheça nossos projetos
+                    </a>
+
+                    <a href="#sobre" class="botao-secundario">
+                        Saiba mais
+                    </a>
+                </div>
             </div>
-            <h1>Bem-vindo ao meu site</h1>
-        </header>
+        </section>
 
-        <main>
+        <section class="sobre" id="sobre">
+            <div class="container">
+                <p class="titulo-menor">Sobre nós</p>
 
-        </main>
+                <h2>Uma iniciativa feita para acolher e transformar</h2>
 
+                <p>
+                    A CG é uma organização fictícia criada para desenvolver
+                    projetos sociais, ambientais e educacionais. Nosso objetivo
+                    é aproximar pessoas, empresas e comunidades.
+                </p>
+            </div>
+        </section>
 
-    </body>
+        <section class="projetos" id="projetos">
+            <div class="container">
+                <p class="titulo-menor">Nossos projetos</p>
 
-    <footer>
+                <h2>Áreas em que atuamos</h2>
 
+                <div class="grade-projetos">
+
+                    <article class="card-projeto">
+                        <h3>Educação</h3>
+                        <p>
+                            Atividades educacionais e oportunidades de
+                            desenvolvimento para jovens.
+                        </p>
+                    </article>
+
+                    <article class="card-projeto">
+                        <h3>Meio ambiente</h3>
+                        <p>
+                            Projetos voltados à sustentabilidade, reciclagem
+                            e conscientização ambiental.
+                        </p>
+                    </article>
+
+                    <article class="card-projeto">
+                        <h3>Apoio comunitário</h3>
+                        <p>
+                            Campanhas solidárias e iniciativas de apoio a
+                            famílias e comunidades.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="faq" id="faq">
+            <div class="container-faq">
+
+                <p class="titulo-menor">Perguntas frequentes</p>
+
+                <h2>Como podemos ajudar?</h2>
+
+                <div class="lista-faq">
+
+                    <div class="item-faq">
+                        <button
+                            class="pergunta-faq"
+                            type="button"
+                            aria-expanded="false"
+                        >
+                            <span>Como posso participar dos projetos?</span>
+                            <span class="icone-faq">+</span>
+                        </button>
+
+                        <div class="resposta-faq">
+                            <p>
+                                Você pode participar preenchendo o formulário
+                                de contato ou entrando em contato com nossa equipe.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq">
+                        <button
+                            class="pergunta-faq"
+                            type="button"
+                            aria-expanded="false"
+                        >
+                            <span>Como posso fazer uma doação?</span>
+                            <span class="icone-faq">+</span>
+                        </button>
+
+                        <div class="resposta-faq">
+                            <p>
+                                As formas de doação serão apresentadas em nossa
+                                página de contato e nas campanhas divulgadas pelo site.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq">
+                        <button
+                            class="pergunta-faq"
+                            type="button"
+                            aria-expanded="false"
+                        >
+                            <span>Empresas podem apoiar a organização?</span>
+                            <span class="icone-faq">+</span>
+                        </button>
+
+                        <div class="resposta-faq">
+                            <p>
+                                Sim. Empresas podem colaborar por meio de
+                                patrocínios, parcerias, doações ou trabalho voluntário.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="item-faq">
+                        <button
+                            class="pergunta-faq"
+                            type="button"
+                            aria-expanded="false"
+                        >
+                            <span>Onde os projetos são realizados?</span>
+                            <span class="icone-faq">+</span>
+                        </button>
+
+                        <div class="resposta-faq">
+                            <p>
+                                Os projetos são realizados em comunidades parceiras,
+                                escolas, centros sociais e espaços públicos.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contato" id="contato">
+            <div class="container">
+                <p class="titulo-menor">Contato</p>
+
+                <h2>Faça parte dessa transformação</h2>
+
+                <p>
+                    Entre em contato para conhecer os projetos, participar como
+                    voluntário ou apoiar nossas iniciativas.
+                </p>
+
+                <a
+                    href="mailto:contato@cg.org.br"
+                    class="botao-principal"
+                >
+                    contato@cg.org.br
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>© 2026 CG. Todos os direitos reservados.</p>
     </footer>
 
     <script src="./js/script.js"></script>
-
+</body>
 
 </html>
