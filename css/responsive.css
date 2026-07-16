@@ -93,3 +93,102 @@
         font-size: 30px;
     }
 }
+
+@media (max-width: 768px) {
+    .carrossel {
+        height: 570px;
+    }
+
+    .conteudo-slide {
+        text-align: center;
+    }
+
+    .conteudo-slide h1,
+    .conteudo-slide h2 {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 38px;
+    }
+
+    .conteudo-slide p {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 16px;
+    }
+
+    .seta-carrossel {
+        width: 40px;
+        height: 40px;
+    }
+
+    .seta-anterior {
+        left: 12px;
+    }
+
+    .seta-proxima {
+        right: 12px;
+    }
+}
+
+@media (max-width: 760px) {
+    .carrossel {
+        width: calc(100% - 30px);
+        height: 500px;
+        margin: 20px auto 60px;
+        border-radius: 18px;
+    }
+
+    .conteudo-slide {
+        width: 80%;
+    }
+
+    .conteudo-slide h1,
+    .conteudo-slide h2 {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .conteudo-slide p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .seta-carrossel {
+        display: none;
+    }
+
+    .indicadores-carrossel {
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 760px) {
+    :root {
+        --espaco-cabecalho: 190px;
+    }
+}
+
+@media (max-width: 850px) {
+    .sobre-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .sobre-destaques {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .sobre-destaques {
+        grid-template-columns: 1fr;
+    }
+
+    .card-numero {
+        min-height: 130px;
+    }
+
+    .introducao-secao {
+        font-size: 16px;
+    }
+}

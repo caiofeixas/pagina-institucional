@@ -4,15 +4,9 @@
 <head>
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta
-        name="description"
-        content="Site institucional voltado para projetos sociais, comunidade e transformação."
-    >
+    <meta name="description" content="Site institucional voltado para projetos sociais, comunidade e transformação.">
 
     <title>CG - Projetos Sociais</title>
 
@@ -26,10 +20,7 @@
         <div class="container-topo">
 
             <a href="#inicio" class="logo">
-                <img
-                    src="./assets/img/logogreen.png"
-                    alt="Logo CG"
-                >
+                <img src="./assets/img/logogreen.png" alt="Logo CG">
             </a>
 
             <nav class="navegacao">
@@ -47,6 +38,101 @@
 
         </div>
     </header>
+    <section class="carrossel" id="inicio">
+
+        <div class="slides">
+
+            <article class="slide ativo">
+                <img src="./assets/img/projeto-educacao.jpg" alt="Projeto social voltado para educação">
+
+                <div class="sombra-slide"></div>
+
+                <div class="conteudo-slide">
+                    <span>Projeto Educação</span>
+
+                    <h1>Construindo oportunidades por meio do conhecimento</h1>
+
+                    <p>
+                        Criamos ações educacionais para apoiar crianças,
+                        jovens e comunidades.
+                    </p>
+
+                    <a href="#projetos" class="botao-slide">
+                        Conheça o projeto
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="./assets/img/projeto-alimentos.jpeg" alt="Projeto social de distribuição de alimentos">
+
+                <div class="sombra-slide"></div>
+
+                <div class="conteudo-slide">
+                    <span>Apoio Comunitário</span>
+
+                    <h2>Solidariedade que chega a quem mais precisa</h2>
+
+                    <p>
+                        Organizamos campanhas de arrecadação e distribuição
+                        de alimentos para famílias.
+                    </p>
+
+                    <a href="#projetos" class="botao-slide">
+                        Conheça o projeto
+                    </a>
+                </div>
+            </article>
+
+            <article class="slide">
+                <img src="./assets/img/projeto-meio-ambiente.jpg" alt="Projeto social voltado ao meio ambiente">
+
+                <div class="sombra-slide"></div>
+
+                <div class="conteudo-slide">
+                    <span>Sustentabilidade</span>
+
+                    <h2>Cuidar do planeta também transforma vidas</h2>
+
+                    <p>
+                        Desenvolvemos ações de conscientização, reciclagem
+                        e preservação ambiental.
+                    </p>
+
+                    <a href="#projetos" class="botao-slide">
+                        Conheça o projeto
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <button class="seta-carrossel seta-anterior" type="button" aria-label="Imagem anterior">
+            &#10094;
+        </button>
+
+        <button class="seta-carrossel seta-proxima" type="button" aria-label="Próxima imagem">
+            &#10095;
+        </button>
+
+        <ul class="indicadores-carrossel">
+            <li>
+                <button class="indicador ativo" type="button" aria-label="Mostrar projeto de educação"
+                    data-slide="0"></button>
+            </li>
+
+            <li>
+                <button class="indicador" type="button" aria-label="Mostrar projeto de apoio comunitário"
+                    data-slide="1"></button>
+            </li>
+
+            <li>
+                <button class="indicador" type="button" aria-label="Mostrar projeto de sustentabilidade"
+                    data-slide="2"></button>
+            </li>
+        </ul>
+
+    </section>
 
     <main>
 
@@ -74,54 +160,161 @@
         </section>
 
         <section class="sobre" id="sobre">
-            <div class="container">
-                <p class="titulo-menor">Sobre nós</p>
+    <div class="container">
 
-                <h2>Uma iniciativa feita para acolher e transformar</h2>
+        <div class="cabecalho-secao">
+            <p class="titulo-menor">Sobre nós</p>
+
+            <h2>Transformando solidariedade em ações que geram impacto</h2>
+
+            <p class="introducao-secao">
+                Somos uma organização social fictícia criada para conectar
+                pessoas, comunidades e empresas em iniciativas voltadas à
+                educação, à sustentabilidade e ao desenvolvimento social.
+            </p>
+        </div>
+
+        <div class="sobre-grid">
+
+            <div class="sobre-texto">
+                <h3>Nossa missão</h3>
 
                 <p>
-                    A CG é uma organização fictícia criada para desenvolver
-                    projetos sociais, ambientais e educacionais. Nosso objetivo
-                    é aproximar pessoas, empresas e comunidades.
+                    Nossa missão é criar oportunidades e contribuir para a
+                    melhoria da qualidade de vida de pessoas em situação de
+                    vulnerabilidade, promovendo ações responsáveis,
+                    transparentes e próximas das comunidades.
                 </p>
+
+                <p>
+                    Desenvolvemos projetos que valorizam a educação, o cuidado
+                    com o meio ambiente, a inclusão social e a participação
+                    comunitária. Cada iniciativa é pensada para gerar resultados
+                    reais e duradouros.
+                </p>
+
+                <h3>Nossos valores</h3>
+
+                <ul class="lista-valores">
+                    <li>Respeito e valorização das pessoas</li>
+                    <li>Transparência em todas as ações</li>
+                    <li>Responsabilidade social e ambiental</li>
+                    <li>Cooperação entre comunidades e parceiros</li>
+                </ul>
             </div>
-        </section>
+
+            <div class="sobre-destaques">
+
+                <article class="card-numero">
+                    <strong>12</strong>
+                    <span>Projetos realizados</span>
+                </article>
+
+                <article class="card-numero">
+                    <strong>850+</strong>
+                    <span>Pessoas atendidas</span>
+                </article>
+
+                <article class="card-numero">
+                    <strong>40</strong>
+                    <span>Voluntários participantes</span>
+                </article>
+
+                <article class="card-numero">
+                    <strong>8</strong>
+                    <span>Comunidades parceiras</span>
+                </article>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
 
         <section class="projetos" id="projetos">
-            <div class="container">
-                <p class="titulo-menor">Nossos projetos</p>
+    <div class="container">
 
-                <h2>Áreas em que atuamos</h2>
+        <div class="cabecalho-secao">
+            <p class="titulo-menor">Nossos projetos</p>
 
-                <div class="grade-projetos">
+            <h2>Iniciativas que ajudam a construir novas possibilidades</h2>
 
-                    <article class="card-projeto">
-                        <h3>Educação</h3>
-                        <p>
-                            Atividades educacionais e oportunidades de
-                            desenvolvimento para jovens.
-                        </p>
-                    </article>
+            <p class="introducao-secao">
+                Atuamos em diferentes áreas para atender necessidades reais
+                das comunidades e promover mudanças positivas.
+            </p>
+        </div>
 
-                    <article class="card-projeto">
-                        <h3>Meio ambiente</h3>
-                        <p>
-                            Projetos voltados à sustentabilidade, reciclagem
-                            e conscientização ambiental.
-                        </p>
-                    </article>
+        <div class="grade-projetos">
 
-                    <article class="card-projeto">
-                        <h3>Apoio comunitário</h3>
-                        <p>
-                            Campanhas solidárias e iniciativas de apoio a
-                            famílias e comunidades.
-                        </p>
-                    </article>
+            <article class="card-projeto">
+                <span class="categoria-projeto">Educação</span>
 
-                </div>
-            </div>
-        </section>
+                <h3>Futuro em Sala</h3>
+
+                <p>
+                    Projeto de reforço escolar, inclusão digital e orientação
+                    profissional para crianças e adolescentes.
+                </p>
+
+                <ul class="detalhes-projeto">
+                    <li>120 jovens atendidos</li>
+                    <li>Oficinas semanais</li>
+                    <li>Apoio de educadores voluntários</li>
+                </ul>
+
+                <a href="#" class="link-projeto">
+                    Conhecer projeto →
+                </a>
+            </article>
+
+            <article class="card-projeto">
+                <span class="categoria-projeto">Comunidade</span>
+
+                <h3>Rede Solidária</h3>
+
+                <p>
+                    Campanhas de arrecadação e distribuição de alimentos,
+                    roupas e produtos essenciais para famílias.
+                </p>
+
+                <ul class="detalhes-projeto">
+                    <li>300 famílias atendidas</li>
+                    <li>Campanhas mensais</li>
+                    <li>Parcerias com empresas locais</li>
+                </ul>
+
+                <a href="#" class="link-projeto">
+                    Conhecer projeto →
+                </a>
+            </article>
+
+            <article class="card-projeto">
+                <span class="categoria-projeto">Sustentabilidade</span>
+
+                <h3>Comunidade Verde</h3>
+
+                <p>
+                    Ações de reciclagem, plantio de árvores e educação ambiental
+                    realizadas em escolas e espaços públicos.
+                </p>
+
+                <ul class="detalhes-projeto">
+                    <li>500 mudas plantadas</li>
+                    <li>Coletas comunitárias</li>
+                    <li>Palestras educativas</li>
+                </ul>
+
+                <a href="#" class="link-projeto">
+                    Conhecer projeto →
+                </a>
+            </article>
+
+        </div>
+
+    </div>
+</section>
 
         <section class="faq" id="faq">
             <div class="container-faq">
@@ -133,11 +326,7 @@
                 <div class="lista-faq">
 
                     <div class="item-faq">
-                        <button
-                            class="pergunta-faq"
-                            type="button"
-                            aria-expanded="false"
-                        >
+                        <button class="pergunta-faq" type="button" aria-expanded="false">
                             <span>Como posso participar dos projetos?</span>
                             <span class="icone-faq">+</span>
                         </button>
@@ -151,11 +340,7 @@
                     </div>
 
                     <div class="item-faq">
-                        <button
-                            class="pergunta-faq"
-                            type="button"
-                            aria-expanded="false"
-                        >
+                        <button class="pergunta-faq" type="button" aria-expanded="false">
                             <span>Como posso fazer uma doação?</span>
                             <span class="icone-faq">+</span>
                         </button>
@@ -169,11 +354,7 @@
                     </div>
 
                     <div class="item-faq">
-                        <button
-                            class="pergunta-faq"
-                            type="button"
-                            aria-expanded="false"
-                        >
+                        <button class="pergunta-faq" type="button" aria-expanded="false">
                             <span>Empresas podem apoiar a organização?</span>
                             <span class="icone-faq">+</span>
                         </button>
@@ -187,11 +368,7 @@
                     </div>
 
                     <div class="item-faq">
-                        <button
-                            class="pergunta-faq"
-                            type="button"
-                            aria-expanded="false"
-                        >
+                        <button class="pergunta-faq" type="button" aria-expanded="false">
                             <span>Onde os projetos são realizados?</span>
                             <span class="icone-faq">+</span>
                         </button>
@@ -219,10 +396,7 @@
                     voluntário ou apoiar nossas iniciativas.
                 </p>
 
-                <a
-                    href="mailto:contato@cg.org.br"
-                    class="botao-principal"
-                >
+                <a href="mailto:contato@cg.org.br" class="botao-principal">
                     contato@cg.org.br
                 </a>
             </div>
